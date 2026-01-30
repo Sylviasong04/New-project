@@ -14,7 +14,7 @@
 
         body {
             font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
             min-height: 100vh;
             color: #333;
         }
@@ -59,6 +59,7 @@
             box-shadow: 0 10px 30px rgba(0,0,0,0.1);
             backdrop-filter: blur(10px);
             height: fit-content;
+            min-width: 250px;
         }
 
         .note-editor {
@@ -69,6 +70,7 @@
             backdrop-filter: blur(10px);
             display: flex;
             flex-direction: column;
+            min-width: 400px;
         }
 
         .search-box {
@@ -89,7 +91,7 @@
         .new-note-btn {
             width: 100%;
             padding: 12px;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
             color: white;
             border: none;
             border-radius: 10px;
@@ -102,7 +104,7 @@
 
         .new-note-btn:hover {
             transform: translateY(-2px);
-            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+            box-shadow: 0 5px 15px rgba(44, 62, 80, 0.4);
         }
 
         .notes-list {
@@ -121,13 +123,13 @@
         }
 
         .note-item:hover {
-            border-color: #667eea;
+            border-color: #34495e;
             transform: translateX(5px);
         }
 
         .note-item.active {
-            border-color: #667eea;
-            background: linear-gradient(135deg, rgba(102, 126, 234, 0.1) 0%, rgba(118, 75, 162, 0.1) 100%);
+            border-color: #34495e;
+            background: linear-gradient(135deg, rgba(52, 73, 94, 0.1) 0%, rgba(44, 62, 80, 0.1) 100%);
         }
 
         .note-title {
@@ -135,6 +137,11 @@
             font-size: 16px;
             margin-bottom: 5px;
             color: #333;
+            word-wrap: break-word;
+            overflow: hidden;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
         }
 
         .note-preview {
@@ -163,6 +170,9 @@
         .editor-title {
             font-size: 1.5rem;
             color: #333;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
         }
 
         .editor-actions {
@@ -218,11 +228,14 @@
             border-radius: 10px;
             font-size: 16px;
             transition: border-color 0.3s ease;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
         }
 
         .form-input:focus {
             outline: none;
-            border-color: #667eea;
+            border-color: #34495e;
         }
 
         .form-textarea {
@@ -240,7 +253,7 @@
 
         .form-textarea:focus {
             outline: none;
-            border-color: #667eea;
+            border-color: #34495e;
         }
 
         .empty-state {
@@ -314,12 +327,12 @@
         }
 
         .notes-list::-webkit-scrollbar-thumb {
-            background: #667eea;
+            background: #34495e;
             border-radius: 3px;
         }
 
         .notes-list::-webkit-scrollbar-thumb:hover {
-            background: #5a6fd8;
+            background: #2c3e50;
         }
     </style>
 </head>
